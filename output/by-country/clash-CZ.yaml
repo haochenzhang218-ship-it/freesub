@@ -5,23 +5,11 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - xiaohe
-  server: 153.76.190.31
+  server: leviko-us2619.shopingggg.ir
   port: 2083
   udp: true
   type: vless
-  uuid: 351a6c8f-82cd-4f0e-a91b-d94a03878d3e
-  tls: true
-  servername: speedtestmark.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /vless-ws
-- name: 🇨🇿 捷克 (Czech) 02 - xiaohe
-  server: 144.31.174.2
-  port: 2083
-  udp: true
-  type: vless
-  uuid: e0416caa-dc0b-4a92-adc2-7bf8ad2e6ee9
+  uuid: c514a68a-3386-44ff-a2fe-ace2de9fb204
   tls: true
   servername: onecloudstream.com
   skip-cert-verify: false
@@ -35,13 +23,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇨🇿 捷克 (Czech) 01 - xiaohe
-  - 🇨🇿 捷克 (Czech) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇨🇿 捷克 (Czech) 01 - xiaohe
-  - 🇨🇿 捷克 (Czech) 02 - xiaohe
 rules:
 - MATCH,PROXIES
