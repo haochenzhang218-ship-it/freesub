@@ -4,24 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇹🇭 泰国 (Thailand) 01 - xiaohe",
-      "server": "45.144.164.241",
-      "server_port": 1081,
-      "method": "chacha20-ietf-poly1305",
-      "password": "ilo6o4xrzbcphakg"
-    },
-    {
       "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 02 - xiaohe",
-      "server": "108.138.26.63",
+      "tag": "🇹🇭 泰国 (Thailand) 01 - xiaohe",
+      "server": "aisplay.ais.co.th",
       "server_port": 80,
-      "uuid": "05f53797-bd04-4006-8a78-41c071e67837",
+      "uuid": "c8c991f5-78b3-4224-918c-3b973fc1b42a",
       "transport": {
         "type": "ws",
-        "path": "/tikvpn2/",
+        "path": "/zaya",
         "headers": {
-          "Host": "d27g7kjkk3cw22.cloudfront.net"
+          "Host": "d18hybc8il36ui.cloudfront.net"
         }
       }
     },
@@ -30,16 +22,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇭 泰国 (Thailand) 01 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 02 - xiaohe"
+        "🇹🇭 泰国 (Thailand) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇭 泰国 (Thailand) 01 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 02 - xiaohe"
+        "🇹🇭 泰国 (Thailand) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
