@@ -6,12 +6,36 @@
     {
       "type": "vless",
       "tag": "🇱🇹 立陶宛 (Lithuania) 01 - xiaohe",
-      "server": "45.15.179.54",
+      "server": "lt.happy-cozy.com",
+      "server_port": 443,
+      "uuid": "aeb891b8-defc-4148-5355-b078eefc9a58",
+      "tls": {
+        "enabled": true,
+        "server_name": "ufw.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs",
+          "short_id": "595704f74eb6"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "UserService"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 02 - xiaohe",
+      "server": "bdc5a0t.lt1.h1clayd.click",
       "server_port": 443,
       "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
       "tls": {
         "enabled": true,
-        "server_name": "bdc5a0t.lt4.h1clayd.click",
+        "server_name": "bdc5a0t.lt1.h1clayd.click",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
@@ -28,14 +52,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇹 立陶宛 (Lithuania) 01 - xiaohe"
+        "🇱🇹 立陶宛 (Lithuania) 01 - xiaohe",
+        "🇱🇹 立陶宛 (Lithuania) 02 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇹 立陶宛 (Lithuania) 01 - xiaohe"
+        "🇱🇹 立陶宛 (Lithuania) 01 - xiaohe",
+        "🇱🇹 立陶宛 (Lithuania) 02 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
