@@ -18,17 +18,6 @@ proxies:
   servername: 6afe6ft.ee1.hopnode.icu
   client-fingerprint: firefox
 - name: 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
-  server: 196.198.111.197
-  port: 8443
-  udp: true
-  type: vless
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 6b128932-v4.cervantes.org.uk
-  skip-cert-verify: false
-  client-fingerprint: edge
-- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe
   server: 2.27.243.120
   port: 443
   udp: true
@@ -43,45 +32,6 @@ proxies:
     path: /
     headers:
       Host: ''
-- name: 🇪🇪 爱沙尼亚 (Estonia) 04 - xiaohe
-  server: 212.2.36.103
-  port: 443
-  udp: true
-  type: vless
-  uuid: ba93203b-4f07-4bd1-a170-6f19d93665bf
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU
-    short-id: 227f99523234d6c5
-  servername: aa4de5t.se-p1.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇪🇪 爱沙尼亚 (Estonia) 05 - xiaohe
-  server: 212.2.36.103
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
-    short-id: a712c20c9ae9fc24
-  servername: e9cc2et.se-p1.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇪🇪 爱沙尼亚 (Estonia) 06 - xiaohe
-  server: 212.2.36.103
-  port: 443
-  udp: true
-  type: vless
-  uuid: ba93203b-4f07-4bd1-a170-6f19d93665bf
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU
-    short-id: 227f99523234d6c5
-  servername: aa4de5t.se-p1.hopnode.icu
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -89,10 +39,6 @@ proxy-groups:
   - AUTO
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
-  - 🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe
-  - 🇪🇪 爱沙尼亚 (Estonia) 04 - xiaohe
-  - 🇪🇪 爱沙尼亚 (Estonia) 05 - xiaohe
-  - 🇪🇪 爱沙尼亚 (Estonia) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -100,9 +46,5 @@ proxy-groups:
   proxies:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
-  - 🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe
-  - 🇪🇪 爱沙尼亚 (Estonia) 04 - xiaohe
-  - 🇪🇪 爱沙尼亚 (Estonia) 05 - xiaohe
-  - 🇪🇪 爱沙尼亚 (Estonia) 06 - xiaohe
 rules:
 - MATCH,PROXIES
