@@ -6,38 +6,40 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - xiaohe",
-      "server": "188.130.139.13",
-      "server_port": 8506,
-      "uuid": "878df5a3-3743-433b-b8cf-8120fc62000b",
-      "flow": "xtls-rprx-vision",
+      "server": "222.167.237.177",
+      "server_port": 443,
+      "uuid": "f4a16e97-d212-4693-aca6-156e7ae21d28",
       "tls": {
         "enabled": true,
-        "server_name": "figuno.karzino-connected.com",
+        "server_name": "myrtle-sound.cdn.cachefleet.com",
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "86851c9f1da3ba07"
       }
     },
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 02 - xiaohe",
-      "server": "176.108.240.45",
+      "server": "80.66.79.158",
       "server_port": 443,
-      "uuid": "3eb28e94-7137-4597-9cc1-e54481ca1f52",
-      "flow": "xtls-rprx-vision",
+      "uuid": "70dbe40d-1974-49ab-a293-cf6063298321",
       "tls": {
         "enabled": true,
-        "server_name": "sbmicro226.grizpliz.am",
+        "server_name": "90ac46t.msk1.safetunn.shop",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "FH7eGHkZqQDyIlj7IZXUR9YWFPB6g9C-fr9OFxX4lxE",
-          "short_id": "2d2827cae1afe6fb"
+          "public_key": "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24",
+          "short_id": "ec25ece1e3a2ca63"
         }
       }
     },
